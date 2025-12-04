@@ -1,0 +1,230 @@
+Chapter Length Analysis Report
+Generated on: 2025-07-11 00:08:24
+Minimum character threshold: 2000
+Total files processed: 71
+Files with short chapters: 36
+Total short chapters found: 353
+================================================================================
+
+FILES WITH SHORT CHAPTERS:
+----------------------------------------
+
+File: Beyond the Divorce.txt
+Total chapters: 1560
+Short chapters (3): 161, 402, 461
+
+File: Girlboss beg for remarriage.txt
+Total chapters: 2697
+Short chapters (5): 807, 808, 809, 810, 983
+
+File: The Divorced Heiress’s Revenge.txt
+Total chapters: 2477
+Short chapters (3): 652, 683, 814
+
+File: a_man_like_none_other_chapters.txt
+Total chapters: 5078
+Short chapters (4): 263, 4079, 4235, 4679
+
+File: a_quick_marriage_chapters.txt
+Total chapters: 517
+Short chapters (9): 363, 364, 365, 366, 367, 368, 369, 370, 371
+--
+
+File: addicted_to_the_genius_lady_with_a_thousand_faces_chapters.txt
+Total chapters: 799
+Short chapters (1): 721
+
+File: an_understated_dominance_chapters.txt
+Total chapters: 2580
+Short chapters (7): 37, 1019, 1020, 1021, 1100, 1108, 1998
+
+File: back_to_love_a_new_beginning_chapters.txt
+Total chapters: 547
+Short chapters (1): 447
+
+File: bound_by_love:_marrying_my_disabled_husband_chapters.txt
+Total chapters: 1590
+Short chapters (13): 10, 13, 22, 25, 141, 142, 154, 172, 222, 336, 382, 1142, 1392
+
+File: bound_by_love_ma_chapters.txt
+Total chapters: 1700
+Short chapters (10): 15, 16, 23, 24, 141, 142, 154, 172, 222, 336
+
+File: cant_win_me_back_chapters.txt
+Total chapters: 2477
+Short chapters (4): 51, 345, 715, 858
+
+File: chasing_my_pregnant_wife_chapters.txt
+Total chapters: 1481
+Short chapters (61): 1365, 1366, 1367, 1368, 1369, 1370, 1371, 1372, 1373, 1374, 1375, 1376, 1377, 1378, 1379, 1380, 1381, 1382, 1383, 1384, 1385, 1386, 1387, 1388, 1389, 1390, 1391, 1392, 1393, 1394, 1395, 1396, 1397, 1398, 1399, 1400, 1401, 1402, 1403, 1404, 1405, 1406, 1407, 1408, 1409, 1410, 1411, 1412, 1413, 1414, 1415, 1416, 1417, 1418, 1419, 1420, 1421, 1422, 1423, 1424, 1425
+
+File: desires_die_hard_chapters.txt
+Total chapters: 970
+Short chapters (26): 306, 313, 325, 354, 399, 420, 422, 434, 480, 508, 519, 550, 581, 627, 631, 658, 706, 714, 752, 757, 760, 761, 766, 776, 803, 804
+
+File: even_after_death_by_lilting_champ_chapters.txt
+Total chapters: 1675
+Short chapters (3): 239, 347, 349
+
+File: ex_husband's_regret_chapters.txt
+Total chapters: 411
+Short chapters (2): 231, 411
+
+File: i_love_you_miss_genius_chapters.txt
+Total chapters: 1461
+Short chapters (7): 24, 30, 236, 408, 615, 923, 1259
+
+File: im_a_quadrillionaire_chapters.txt
+Total chapters: 2884
+Short chapters (3): 1750, 1826, 1856
+
+File: leaving_the_country_after_divorce_chapters.txt
+Total chapters: 2086
+Short chapters (7): 1123, 1124, 1389, 1390, 1391, 1392, 1393
+
+File: life_after_prison_chapters.txt
+Total chapters: 2340
+Short chapters (9): 33, 140, 540, 1092, 1120, 1145, 1249, 1319, 1521
+
+File: love_at_first_novel_chapters.txt
+Total chapters: 4201
+Short chapters (7): 70, 203, 246, 247, 562, 566, 1110
+
+File: loving_you_in_secret_chapters.txt
+Total chapters: 1750
+Short chapters (11): 128, 144, 145, 148, 314, 389, 390, 399, 400, 509, 510
+
+File: madam's_identities_shocks_the_entire_city_again_chapters.txt
+Total chapters: 3496
+Short chapters (43): 3454, 3455, 3456, 3457, 3458, 3459, 3460, 3461, 3462, 3463, 3464, 3465, 3466, 3467, 3468, 3469, 3470, 3471, 3472, 3473, 3474, 3475, 3476, 3477, 3478, 3479, 3480, 3481, 3482, 3483, 3484, 3485, 3486, 3487, 3488, 3489, 3490, 3491, 3492, 3493, 3494, 3495, 3496
+
+File: married_at_first_sight_by_gu_lingfei_chapters.txt
+Total chapters: 4524
+Short chapters (5): 70, 203, 246, 261, 1108
+
+File: no_chance_of_remarriage:_get_lost_chapters.txt
+Total chapters: 2078
+Short chapters (3): 890, 891, 893
+
+File: noble_husband_at_the_door_chapters.txt
+Total chapters: 5436
+Short chapters (2): 3036, 3757
+
+File: the_almighty_dragon_general_chapters.txt
+Total chapters: 7663
+Short chapters (9): 58, 109, 272, 695, 2379, 2391, 3618, 6007, 7138
+
+File: the_charismatic_charlie_wade_chapters.txt
+Total chapters: 5347
+Short chapters (45): 863, 1295, 1372, 1374, 1380, 1385, 1388, 1392, 1406, 1407, 1411, 1417, 1420, 1422, 1425, 1445, 1448, 1452, 1456, 1457, 1460, 1471, 1477, 1481, 1482, 1504, 1507, 1543, 1582, 1585, 1587, 1618, 1622, 1630, 1632, 1636, 1644, 1660, 1662, 1663, 1674, 1687, 1690, 1696, 4135
+
+File: the_day_i_kissed_an_older_man_chapters.txt
+Total chapters: 2938
+Short chapters (2): 279, 1418
+
+File: the_divorce_prescription_chapters.txt
+Total chapters: 638
+Short chapters (2): 80, 131
+
+File: the_divorced_billionaire_heiress_boss_chapters.txt
+Total chapters: 2627
+Short chapters (9): 264, 629, 656, 895, 1120, 1121, 1170, 1176, 1187
+
+File: the_divorced_heiress's_revenge_chapters.txt
+Total chapters: 2477
+Short chapters (3): 652, 683, 814
+
+File: the_enticing_ceo's_chosen_bride_chapters.txt
+Total chapters: 2136
+Short chapters (5): 1, 506, 507, 559, 570
+
+File: the_ex_husband's_revenge_chapters.txt
+Total chapters: 3183
+Short chapters (5): 1648, 1702, 1905, 2358, 2584
+
+File: the_untouchable_ex_wife_chapters.txt
+Total chapters: 2352
+Short chapters (11): 500, 501, 1266, 1269, 1272, 1344, 1634, 1665, 1848, 1849, 1902
+
+File: when_his_eyes_opened_chapters.txt
+Total chapters: 3177
+Short chapters (12): 245, 1317, 1337, 1359, 1360, 1373, 1520, 1521, 1994, 1995, 1996, 2020
+
+File: you_are_mine_omega_chapters.txt
+Total chapters: 226
+Short chapters (1): 13
+
+================================================================================
+ALL FILES SUMMARY:
+--------------------
+Beyond the Divorce.txt: 1560 chapters, 3 SHORT
+Girlboss beg for remarriage.txt: 2697 chapters, 5 SHORT
+The Divorced Heiress’s Revenge.txt: 2477 chapters, 3 SHORT
+a_man_like_none_other_chapters.txt: 5078 chapters, 4 SHORT
+a_quick_marriage_chapters.txt: 517 chapters, 9 SHORT
+a_second_chance_with_chapters.txt: 1900 chapters, OK
+addicted_to_the_genius_lady_with_a_thousand_faces_chapters.txt: 799 chapters, 1 SHORT
+almighty_mrs._finn_chapters.txt: 464 chapters, OK
+always_been_yours_chapters.txt: 1523 chapters, OK
+an_understated_dominance_chapters.txt: 2580 chapters, 7 SHORT
+back_to_love_a_new_beginning_chapters.txt: 547 chapters, 1 SHORT
+best_friend_div_chapters.txt: 205 chapters, OK
+between_ruin_and_resolve_my_ex_husband's_regret_chapters.txt: 900 chapters, OK
+bound_by_love:_marrying_my_disabled_husband_chapters.txt: 1590 chapters, 13 SHORT
+bound_by_love_ma_chapters.txt: 1700 chapters, 10 SHORT
+cant_win_me_back_chapters.txt: 2477 chapters, 4 SHORT
+chasing_my_pregnant_wife_chapters.txt: 1481 chapters, 61 SHORT
+comeback_of_the_ad_chapters.txt: 1416 chapters, OK
+contract_marriage_with_the_disabled_ceo_chapters.txt: 176 chapters, OK
+crazy_for_her_chapters.txt: 711 chapters, OK
+desires_die_hard_chapters.txt: 970 chapters, 26 SHORT
+even_after_death_by_lilting_champ_chapters.txt: 1675 chapters, 3 SHORT
+ex_husband's_regret_chapters.txt: 411 chapters, 2 SHORT
+fat_to_tcurs_lycan_pr_chapters.txt: 1346 chapters, OK
+healing_my_disabled_husband_chapters.txt: 1056 chapters, OK
+i_love_you_miss_genius_chapters.txt: 1461 chapters, 7 SHORT
+im_a_quadrillionaire_chapters.txt: 2884 chapters, 3 SHORT
+leaving_the_country_after_divorce_chapters.txt: 2086 chapters, 7 SHORT
+life_after_prison_chapters.txt: 2340 chapters, 9 SHORT
+love_after_divorce_chapters.txt: 696 chapters, OK
+love_at_first_novel_chapters.txt: 4201 chapters, 7 SHORT
+love_unbreakable_chapters.txt: 1682 chapters, OK
+loving_you_in_secret_chapters.txt: 1750 chapters, 11 SHORT
+madam's_identities_shocks_the_entire_city_again_chapters.txt: 3496 chapters, 43 SHORT
+married_at_first_sight_by_gu_lingfei_chapters.txt: 4524 chapters, 5 SHORT
+marrying_a_secret_zillionaire_chapters.txt: 770 chapters, OK
+meet_my_brothers_by_red_thirteen_chapters.txt: 1187 chapters, OK
+my_coldhearted_ex_demands_a_remarriage_chapters.txt: 1041 chapters, OK
+my_hockey_alpha_chapters.txt: 818 chapters, OK
+no_chance_of_remarriage:_get_lost_chapters.txt: 2078 chapters, 3 SHORT
+noble_husband_at_the_door_chapters.txt: 5436 chapters, 2 SHORT
+nora_chapters.txt: 1066 chapters, OK
+one_year_to_part_passion_and_deception_chapters.txt: 120 chapters, OK
+pampered_by_the_ruthless_underground_boss_chapters.txt: 680 chapters, OK
+rejecd_no_mor_am_wy_o_chapters.txt: 1120 chapters, OK
+requiem_of_a_broken_heart_chapters.txt: 640 chapters, OK
+secrets_of_the_neglected_wife_chapters.txt: 1087 chapters, OK
+seducing_my_ex's_father_in_law_chapters.txt: 604 chapters, OK
+shrouded_affections_winning_back_my_ceo_wife_chapters.txt: 1060 chapters, OK
+that_prince_is_a_girl:_the_vicious_king's_captive_slave_mate_chapters.txt: 790 chapters, OK
+the_almighty_dragon_general_chapters.txt: 7663 chapters, 9 SHORT
+the_ceo's_little_ones_chapters.txt: 363 chapters, OK
+the_charismatic_charlie_wade_chapters.txt: 5347 chapters, 45 SHORT
+the_day_i_kissed_an_older_man_chapters.txt: 2938 chapters, 2 SHORT
+the_divorce_prescription_chapters.txt: 638 chapters, 2 SHORT
+the_divorced_billionaire_heiress_boss_chapters.txt: 2627 chapters, 9 SHORT
+the_divorced_heiress's_revenge_chapters.txt: 2477 chapters, 3 SHORT
+the_enticing_ceo's_chosen_bride_chapters.txt: 2136 chapters, 5 SHORT
+the_ex_husband's_revenge_chapters.txt: 3183 chapters, 5 SHORT
+the_jilted_heiress_return_to_the_high_life_chapters.txt: 840 chapters, OK
+the_moment_that_marked_us_chapters.txt: 227 chapters, OK
+the_substitute_wife_my_poor_husband_is_a_billionaire_chapters.txt: 631 chapters, OK
+the_untouchable_ex_wife_chapters.txt: 2352 chapters, 11 SHORT
+the_unwanted_wif_chapters.txt: 1405 chapters, OK
+the_wrong_woman_chapters.txt: 1088 chapters, OK
+too_late_mr._billionaire_you_can't_afford_me_now_chapters.txt: 820 chapters, OK
+twins_in_her_womb:_sir_president,_please_be_gentle_chapters.txt: 6868 chapters, OK
+unforgettable_love_chapters.txt: 877 chapters, OK
+unspoken_hearts_m_chapters.txt: 1340 chapters, OK
+when_his_eyes_opened_chapters.txt: 3177 chapters, 12 SHORT
+you_are_mine_omega_chapters.txt: 226 chapters, 1 SHORT
